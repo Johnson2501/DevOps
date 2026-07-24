@@ -1,0 +1,79 @@
+1. Initializing a New Repository
+git init
+Description: Created a new local Git repository in the current project directory.----------------------------------------------------------
+2. Configuring Global Username
+git config--global user.name "Francis-M-D"
+Description: Configured the global Git username to identify the author of future commits.----------------------------------------------------------
+3. Configuring Global Email
+git config--global user.email "francis2882001@gmail.com"
+Description: Configured the global email address used to identify the author of future commits.----------------------------------------------------------
+4. Checking Repository Status
+git status
+Description: Displayed the current state of the working directory, including staged, modified,
+and untracked files.----------------------------------------------------------
+5. Staging All Changes
+git add .
+Description: Added all new, modified, and deleted files to the staging area for committing.----------------------------------------------------------
+6. Staging a Specific File
+git add <filename>
+Description: Added a specific file to the staging area without affecting other files.----------------------------------------------------------
+7. Saving Changes to Repository History
+git commit-m "Commit message"
+Description: Recorded the staged changes into the repository history with a descriptive
+commit message.----------------------------------------------------------
+8. Viewing Commit History
+git log
+Description: Displayed the complete chronological history of commits in the repository.----------------------------------------------------------
+9. Viewing Commit History (Short Format)
+git log--oneline
+Description: Displayed a compact version of the commit history, showing one commit per line.----------------------------------------------------------
+10. Listing Local Branches
+git branch
+Description: Displayed all local branches and highlighted the currently active branch.
+----------------------------------------------------------
+11. Creating a New Branch
+git branch <branch-name>
+Description: Created a new branch without switching to it.----------------------------------------------------------
+12. Switching Branches (Recommended)
+git switch <branch-name>
+Description: Switched the working directory to an existing branch.----------------------------------------------------------
+13. Creating and Switching to a New Branch
+git switch-c <branch-name>
+Description: Created a new branch and immediately switched to it.----------------------------------------------------------
+14. Switching Branches (Older Method)
+git checkout <branch-name>
+Description: Switched from the current branch to the specified branch.----------------------------------------------------------
+15. Creating and Switching Using Checkout
+git checkout-b <branch-name>
+Description: Created a new branch and switched to it in a single command.----------------------------------------------------------
+16. Deleting a Branch
+git branch-d <branch-name>
+Description: Deleted a branch that has already been merged.----------------------------------------------------------
+17. Force Deleting a Branch
+git branch-D <branch-name>
+Description: Deleted a branch regardless of its merge status.----------------------------------------------------------
+18. Renaming the Current Branch
+git branch-m <new-branch-name>
+Description: Renamed the currently active branch.----------------------------------------------------------
+19. Cloning a Remote Repository
+git clone <repository-url>
+Description: Downloaded a complete copy of an existing remote Git repository.----------------------------------------------------------
+20. Viewing Remote Repositories
+git remote-v
+Description: Displayed the configured remote repositories and their URLs.----------------------------------------------------------
+21. Adding a Remote Repository
+git remote add origin <repository-url>
+Description: Connected the local repository to a remote repository.
+----------------------------------------------------------
+22. Fetching Remote Changes
+git fetch
+Description: Downloaded the latest changes from the remote repository without merging them.----------------------------------------------------------
+23. Pulling Remote Changes
+git pull origin main
+Description: Downloaded and merged the latest changes from the specified remote branch.----------------------------------------------------------
+24. Pushing Changes to Remote Repository
+git push origin main
+Description: Uploaded local commits to the specified branch of the remote repository.----------------------------------------------------------
+25. Pushing a New Branch
+git push-u origin <branch-name>
+Description: Uploaded a newly created branch and established upstream tracking.---------------------------------------------------------
